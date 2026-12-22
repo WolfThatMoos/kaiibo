@@ -1,0 +1,11 @@
+build/
+out/
+build_switch2/
+*.elf
+*.ovl
+*.nacp
+*.nso
+*.map
+.DS_Store
+._*
+/release/
